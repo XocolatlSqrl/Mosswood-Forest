@@ -1558,7 +1558,7 @@ EndIf
    EndIf ' if wheatgrown=1
    If wheatgrown=2 Then
     If roomnumber=19 Then
-     Print @(party-100, party-50) "The grains are growing."
+     Print @(partx-100, party-50) "The grains are growing."
      GoTo endtalk
     EndIf
     Print @(partx-100, party-50) "The wheat is"
@@ -2369,7 +2369,7 @@ Print @(70,32) "I don't feel any effects."
   Print @(playerx, playery+151) "in the box."
   GoTo enduseit
   EndIf
-  If uitname$="sugar" And playerx>163 And playerx<200 And playry=7 Then
+  If uitname$="sugar" And playerx>163 And playerx<200 And playery=7 Then
   box2=1
   loseitem(uitname$)
   Print @(playerx, playery+140) "You put the sugar"
